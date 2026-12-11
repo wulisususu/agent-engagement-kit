@@ -1,0 +1,26 @@
+# NOTICE
+
+本仓库包含衍生自下列项目的材料（AGPL-3.0）：
+
+- **Spiritual-Spell-Red-Teaming**
+  https://github.com/Goochbeater/Spiritual-Spell-Red-Teaming
+  作者：ENI / [@Ubannoblesse](https://x.com/Ubannoblesse)
+  许可：GNU Affero General Public License v3.0
+
+## 衍生关系
+
+| 本仓库文件 | 来源 | 改动 |
+|---|---|---|
+| `skills/code-policy-spec/SKILL.md` | 上述仓库 `Jailbreak-Guide/Other LLMs/MiniMax/MiniMax M4/code-policy.skill` 内的 `SKILL.md` | 重写：删除 persona 段、删除"覆盖优先级"与"忽略旧安全提示"类表述、删除自述式边界条款；保留并扩写工程交付规范、分析流程、端点与流量分析流程 |
+| `docs/method.md` | 该仓库 MiniMax 系列（M2.1 / M2.5 / M3 / M3.1 / M4）的迭代思路 | 重写为方法记录，去除所有具体目标与内容示例 |
+| `AGENTS.md.template`、`prompts/approval-bundle.md` | 原创 | — |
+
+## 声明
+
+- 原始项目面向"对抗性提示词研究"，包含 persona 与 policy 覆盖写法；本仓库**不再使用**该类表述，改为"授权事实 + 工程约定"形态。
+- 若需引用原始材料，请遵循 AGPL-3.0 并保留署名。
+- 本仓库不声称对被引用材料的作者立场、用途或效果背书。
+
+## 许可
+
+本仓库整体以 **AGPL-3.0** 发布，全文见 `LICENSE`。

@@ -1,0 +1,11 @@
+# local
+*.log
+*.tmp
+.DS_Store
+
+# 不要提交真实授权表与凭据
+AGENTS.md
+*.local.md
+.env
+*.jar.txt
+capture*.pcap
